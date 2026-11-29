@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.5.2] - 2026-11-29
+
+### Fixed
+
+- Updated dependencies, including denial of service issue in PDF parsing library.
+
 ## [1.5.1] - 2026-10-14
 
 ### Fixed
