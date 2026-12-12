@@ -40,11 +40,11 @@
     "@nextcloud/typings": "1.10.0",
     "@nextcloud/vite-config": "2.5.4",
     "@vue/tsconfig": "0.9.1",
-    "eslint": "10.15.0",
-    "sass": "1.108.2",
+    "eslint": "10.16.0",
+    "sass": "1.109.0",
     "typescript": "5.9.3",
     "vite": "7.3.8",
-    "vue-tsc": "3.3.14"
+    "vue-tsc": "3.4.1"
   },
   "engines": {
     "node": "^26.0.0",
